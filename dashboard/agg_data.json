@@ -1,0 +1,98 @@
+{
+  "n_total": 8000,
+  "n_train": 6400,
+  "n_test": 1600,
+  "default_rate": 0.3135,
+  "models": {
+    "Logistic Regression": {
+      "accuracy": 0.7344,
+      "precision": 0.5614,
+      "recall": 0.7012,
+      "f1": 0.6236,
+      "roc_auc": 0.7974
+    },
+    "Random Forest": {
+      "accuracy": 0.7719,
+      "precision": 0.7045,
+      "recall": 0.4701,
+      "f1": 0.5639,
+      "roc_auc": 0.7906
+    },
+    "Gradient Boosting": {
+      "accuracy": 0.7781,
+      "precision": 0.7082,
+      "recall": 0.498,
+      "f1": 0.5848,
+      "roc_auc": 0.7977
+    }
+  },
+  "best_model": "Gradient Boosting",
+  "threshold_sweep": [
+    {
+      "threshold": 0.3,
+      "precision": 0.5804,
+      "recall": 0.6972,
+      "f1": 0.6335
+    },
+    {
+      "threshold": 0.4,
+      "precision": 0.6377,
+      "recall": 0.5857,
+      "f1": 0.6106
+    },
+    {
+      "threshold": 0.5,
+      "precision": 0.7082,
+      "recall": 0.498,
+      "f1": 0.5848
+    },
+    {
+      "threshold": 0.6,
+      "precision": 0.7536,
+      "recall": 0.4203,
+      "f1": 0.5396
+    }
+  ],
+  "top_features": [
+    {
+      "feature": "num__debt_to_income_pct",
+      "importance": 0.5209
+    },
+    {
+      "feature": "num__credit_score",
+      "importance": 0.2088
+    },
+    {
+      "feature": "num__monthly_income_inr",
+      "importance": 0.1019
+    },
+    {
+      "feature": "num__loan_amount_inr",
+      "importance": 0.0609
+    },
+    {
+      "feature": "num__past_default",
+      "importance": 0.0385
+    },
+    {
+      "feature": "num__existing_emi_inr",
+      "importance": 0.0204
+    },
+    {
+      "feature": "num__age",
+      "importance": 0.0135
+    },
+    {
+      "feature": "num__loan_tenure_months",
+      "importance": 0.0094
+    },
+    {
+      "feature": "cat__employment_type_Gig",
+      "importance": 0.0072
+    },
+    {
+      "feature": "cat__loan_purpose_Business",
+      "importance": 0.0057
+    }
+  ]
+}
